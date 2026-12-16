@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Material You dynamic color accents for Android 12+ -->
+  <color name="void_primary">?attr/colorPrimary</color>
+  <color name="void_primary_dark">?attr/colorPrimaryVariant</color>
+  <color name="void_on_primary">?attr/colorOnPrimary</color>
+  <color name="void_secondary">?attr/colorSecondary</color>
+  <color name="void_secondary_dark">?attr/colorSecondaryVariant</color>
+  <color name="void_on_secondary">?attr/colorOnSecondary</color>
+</resources>

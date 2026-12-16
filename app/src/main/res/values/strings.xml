@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Void Launcher</string>
+  <string name="settings_title">Launcher Settings</string>
+  <string name="diy_icon_studio">DIY Icon Studio</string>
+  <string name="animation_studio">Animation Studio</string>
+  <string name="void_notification_service">Void Notification Service</string>
+  <string name="void_control_center">Void Control Center</string>
+  <string name="cancel">Cancel</string>
+  <string name="done">Done</string>
+  <string name="edit_home_screen">Edit Home Screen</string>
+  <string name="uninstall">Uninstall</string>
+  <string name="remove_app">Remove App</string>
+  <string name="jiggle_mode_hint">Long press to edit</string>
+  <string name="brightness">Brightness</string>
+  <string name="volume">Volume</string>
+  <string name="wifi">Wi-Fi</string>
+  <string name="mobile_data">Mobile Data</string>
+  <string name="bluetooth">Bluetooth</string>
+  <string name="airplane_mode">Airplane Mode</string>
+  <string name="dark_mode">Dark Mode</string>
+  <string name="flashlight">Flashlight</string>
+  <string name="auto_rotate">Auto Rotate</string>
+  <string name="screen_record">Screen Record</string>
+  <string name="now_playing">Now Playing</string>
+  <string name="animation_speed">Animation Speed</string>
+  <string name="spring_stiffness">Spring Stiffness</string>
+  <string name="spring_damping">Spring Damping</string>
+  <string name="animation_preset">Animation Preset</string>
+  <string name="page_transition">Page Transition</string>
+  <string name="custom_icon">Custom Icon</string>
+  <string name="icon_mask">Icon Mask</string>
+  <string name="icon_scale">Icon Scale</string>
+  <string name="icon_background">Icon Background</string>
+  <string name="hide_label">Hide Label</string>
+  <string name="rename">Rename</string>
+  <string name="performance_mode">Performance Mode</string>
+  <string name="lite_blur_mode">Lite Blur Mode</string>
+  <string name="custom_animations">Custom Animations</string>
+  <string name="particle_effects">Particle Effects</string>
+  <string name="control_center">Control Center</string>
+  <string name="app_library">App Library</string>
+  <string name="widget_stacks">Widget Stacks</string>
+  <string name="spotlight_search">Spotlight Search</string>
+  <string name="status_bar">Status Bar</string>
+  <string name="icon_pack">Icon Pack</string>
+</resources>

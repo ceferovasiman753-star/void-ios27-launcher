@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="Theme.VoidLauncher" parent="android:Theme.Material.Light.NoActionBar">
+  <item name="android:windowBackground">@color/window_background</item>
+  <item name="android:windowShowWallpaper">true</item>
+  <item name="android:windowTranslucentStatus">false</item>
+  <item name="android:windowTranslucentNavigation">false</item>
+  <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+  <item name="android:enforceStatusBarContrast">false</item>
+  <item name="android:enforceNavigationBarContrast">false</item>
+  </style>
+
+  <style name="Theme.VoidLauncher.Settings" parent="Theme.Material3.DayNight.NoActionBar">
+  <item name="colorPrimary">@color/void_primary</item>
+  <item name="colorPrimaryVariant">@color/void_primary_dark</item>
+  <item name="colorOnPrimary">@color/void_on_primary</item>
+  <item name="colorSecondary">@color/void_secondary</item>
+  <item name="colorSecondaryVariant">@color/void_secondary_dark</item>
+  <item name="colorOnSecondary">@color/void_on_secondary</item>
+  </style>
+</resources>

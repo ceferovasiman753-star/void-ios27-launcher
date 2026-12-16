@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Void Launcher Brand Colors -->
+  <color name="void_primary">#0A84FF</color>
+  <color name="void_primary_dark">#0066CC</color>
+  <color name="void_on_primary">#FFFFFF</color>
+  <color name="void_secondary">#BF5AF2</color>
+  <color name="void_secondary_dark">#9D3EC8</color>
+  <color name="void_on_secondary">#FFFFFF</color>
+  <color name="void_background">#000000</color>
+  <color name="window_background">#000000</color>
+  <color name="void_surface">#1C1C1E</color>
+  <color name="void_surface_variant">#2C2C2E</color>
+  <color name="void_text_primary">#FFFFFF</color>
+  <color name="void_text_secondary">#8E8E93</color>
+  <color name="void_glass">#99000000</color>
+  <color name="void_glass_light">#33FFFFFF</color>
+  <color name="void_error">#FF453A</color>
+  <color name="void_success">#30D158</color>
+  <color name="void_warning">#FF9F0A</color>
+</resources>

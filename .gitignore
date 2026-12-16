@@ -1,0 +1,39 @@
+# Build outputs
+build/
+app/build/
+app/release/
+app/*.apk
+app/*.aab
+
+# Gradle
+.gradle/
+gradle-app.setting
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config
+local.properties
+
+# Keystore (keep your actual keystore out!)
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp

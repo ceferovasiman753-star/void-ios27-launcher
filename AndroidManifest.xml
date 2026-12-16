@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:tools="http://schemas.android.com/tools"
+  package="com.void.launcher">
+
+  <!-- Launcher Permissions -->
+  <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"
+  tools:ignore="QueryAllPackagesPermission" />
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.SET_WALLPAPER" />
+  <uses-permission android:name="android.permission.SET_WALLPAPER_HINTS" />
+  <uses-permission android:name="android.permission.EXPAND_STATUS_BAR" />
+  <uses-permission android:name="android.permission.WRITE_SETTINGS"
+  tools:ignore="ProtectedPermissions" />
+  <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+  <uses-permission android:name="android.permission.BIND_APPWIDGET" />
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+  <!-- Control Center Permissions -->
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+  <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+  <uses-permission android:name="android.permission.BLUETOOTH" />
+  <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+  <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+  <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+  <uses-permission android:name="android.permission.ACCESS_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.STATUS_BAR" />
+  <uses-permission android:name="android.permission.STATUS_BAR_SERVICE" />
+  <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+  android:maxSdkVersion="32" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+  android:maxSdkVersion="32"
+  tools:ignore="ScopedStorage" />
+
+  <!-- Animation & Performance -->
+  <uses-permission android:name="android.permission.SET_PREF_DISPLAY_SIZE" />
+
+  <application
+  android:name=".VoidLauncherApp"
+  android:allowBackup="true"
+  android:dataExtractionRules="@xml/data_extraction_rules"
+  android:fullBackupContent="@xml/backup_rules"
+  android:icon="@mipmap/ic_launcher"
+  android:label="@string/app_name"
+  android:roundIcon="@mipmap/ic_launcher_round"
+  android:supportsRtl="true"
+  android:theme="@style/Theme.VoidLauncher"
+  tools:targetApi="34">
+
+  <!-- Main Launcher Activity -->
+  <activity
+  android:name=".ui.home.MainActivity"
+  android:exported="true"
+  android:launchMode="singleTask"
+  android:windowSoftInputMode="adjustResize"
+  tools:ignore="RedundantLabel">
+  <intent-filter>
+  <action android:name="android.intent.action.MAIN" />
+  <category android:name="android.intent.category.HOME" />
+  <category android:name="android.intent.category.DEFAULT" />
+  <category android:name="android.intent.category.LAUNCHER" />
+  </intent-filter>
+  </activity>
+
+  <!-- Settings Activity -->
+  <activity
+  android:name=".ui.settings.SettingsActivity"
+  android:exported="false"
+  android:label="@string/settings_title"
+  android:theme="@style/Theme.VoidLauncher.Settings" />
+
+  <!-- DIY Icon Studio Activity -->
+  <activity
+  android:name=".ui.settings.icons.DiyIconStudioActivity"
+  android:exported="false"
+  android:label="@string/diy_icon_studio"
+  android:theme="@style/Theme.VoidLauncher.Settings" />
+
+  <!-- Animation Studio Activity -->
+  <activity
+  android:name=".ui.settings.animations.AnimationStudioActivity"
+  android:exported="false"
+  android:label="@string/animation_studio"
+  android:theme="@style/Theme.VoidLauncher.Settings" />
+
+  <!-- Notification Listener Service -->
+  <service
+  android:name=".services.NotificationListenerService"
+  android:exported="false"
+  android:label="@string/void_notification_service"
+  android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+  <intent-filter>
+  <action android:name="android.service.notification.NotificationListenerService" />
+  </intent-filter>
+  </service>
+
+  <!-- Control Center Service -->
+  <service
+  android:name=".services.ControlCenterService"
+  android:exported="false"
+  android:label="@string/void_control_center"
+  android:foregroundServiceType="specialUse">
+  <property
+  android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+  android:value="void_control_center" />
+  </service>
+
+  <!-- Package Removed Receiver -->
+  <receiver
+  android:name=".receivers.PackageRemovedReceiver"
+  android:exported="false">
+  <intent-filter>
+  <action android:name="android.intent.action.PACKAGE_REMOVED" />
+  <data android:scheme="package" />
+  </intent-filter>
+  </receiver>
+
+  <!-- Boot Completed Receiver -->
+  <receiver
+  android:name=".receivers.BootCompletedReceiver"
+  android:exported="true">
+  <intent-filter>
+  <action android:name="android.intent.action.BOOT_COMPLETED" />
+  <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+  </intent-filter>
+  </receiver>
+
+  </application>
+
+</manifest>
